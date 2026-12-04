@@ -1,0 +1,36 @@
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Runtime uploads and logs
+/uploads/**
+!/uploads/.gitkeep
+*.log
+
+# Java / Maven
+/backend/target/
+/backend/.classpath
+/backend/.project
+/backend/.settings/
+/backend/.springBeans
+/backend/.sts4-cache/
+/backend/.apt_generated/
+/backend/.factorypath
+/backend/.idea/
+/backend/*.iml
+
+# Node / Vite
+/frontend/node_modules/
+/frontend/dist/
+/frontend/dist-ssr/
+/frontend/coverage/
+/frontend/.vite/
+/frontend/*.local
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
